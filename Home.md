@@ -1,5 +1,6 @@
 Welcome to the Verification wiki!
 
+```
 import traceback
 import logging
 
@@ -37,3 +38,4 @@ Traceback (most recent call last):
     logging.error(stack_info=True)
 TypeError: error() missing 1 required positional argument: 'msg'
 """
+```
